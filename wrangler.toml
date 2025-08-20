@@ -1,0 +1,7 @@
+name = "gist-config-manager"
+main = "index.js"
+compatibility_date = "2023-11-21" # 使用一个近期的日期
+
+[vars]
+GIST_ID = "939fa18978f54f16dcf257ef0e80f7f4"
+FILENAME = "gistfile1.txt"
